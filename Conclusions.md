@@ -1,1 +1,1 @@
-,,mmmm
+We have created a C++ game that follows the Boolean Logic and also the board game bOOLeO, we hope you like our project and leave a star on our Repo! :)
