@@ -1,5 +1,5 @@
 <ul>
-  <li><a href="https://github.com/SMTashev20/Physics_Project/wiki/About">About</a>
+  <li><a href="https://github.com/SYSolakov20/onsens/wiki/About">About</a>
     <ul>
       <li>Summary of the project</li>
       <li>Team</li>
