@@ -1,4 +1,5 @@
-![Logo](https://media.discordapp.net/attachments/966759188632051792/971498206825418822/Frame_2.png)
+![Logo](https://user-images.githubusercontent.com/85336774/168672670-f64ecd25-46b3-4ac5-97db-706960d50514.png)
+
 <hr>
 
 <h2>Table of content: </h2>
