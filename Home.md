@@ -25,6 +25,7 @@
         <li>Presntation</li>
         <li>QA documentation</li>
         <li>Design documentation</li>
+        <li>User guide</li>
     </ul>
   <li><a href="https://github.com/SYSolakov20/onsens/wiki/How-to-download">How to download</a></li>
   <li><a href="https://github.com/SYSolakov20/onsens/wiki/Conclusions">Conclusions</a></li>
